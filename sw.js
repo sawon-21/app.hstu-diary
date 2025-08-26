@@ -1,4 +1,4 @@
-const CACHE_NAME = 'hstu~diary-v~20-08';
+const CACHE_NAME = 'hstu~diary-v~26-08';
 const urlsToCache = [
   '/',
   '/index.html',
